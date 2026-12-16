@@ -38,7 +38,7 @@ Enhanced uses its own Anki note IDs and starts with a fresh review schedule. The
 
 This independent English fork matches all 319 place records in [Ultimate Geography v5.3](https://github.com/anki-geo/ultimate-geography/releases/tag/v5.3) by source note ID and retains one separately labelled historical Artsakh note. The source tree also preserves the parent project and its multilingual build. See the [edition notes](enhanced/README.md) for details.
 
-The original deck, templates, flags and maps are the work of the Ultimate Geography contributors and the credited artists. The enhanced stories were developed in Alex’s study deck with AI assistance. Media credits live on the cards and in the [asset register](enhanced/media-credits.csv). The [upstream licence](LICENSE.md) and [third-party notices](enhanced/credits/) cover the inherited material.
+The original deck, templates, flags and maps are the work of the Ultimate Geography contributors and the credited artists. The enhanced stories were developed in Alex’s study deck with AI assistance. Media credits live on the cards and in the [asset register](enhanced/media-credits.csv). Alex’s original additions are available under [CC BY 4.0](LICENSE-ENHANCEMENTS.md). The [upstream licence](LICENSE.md) and [third-party notices](enhanced/credits/) cover the inherited material.
 
 ## Help improve it
 
